@@ -1,0 +1,29 @@
+.main {
+    background-color: #0d0e10;
+}
+
+.block-container {
+    padding-top: 2rem;
+    max-width: 1400px;
+}
+
+.card {
+    background: rgba(30,30,30,.6);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.title-gradient{
+    font-size:48px;
+    font-weight:700;
+
+    background: linear-gradient(
+        90deg,
+        #54e98a,
+        #9cffb8
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
