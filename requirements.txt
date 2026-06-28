@@ -5,3 +5,6 @@ pillow
 numpy
 torch
 torchvision
+transformers
+timm
+sentencepiece
