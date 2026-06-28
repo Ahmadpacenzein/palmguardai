@@ -357,7 +357,7 @@ with m2:
     st.markdown("""
     <div class="card">
     <div class="metric-title">ACCURACY</div>
-    <div class="metric-value">77.78%</div>
+    <div class="metric-value">69.55%</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -469,20 +469,12 @@ with left:
     📋 Supported Detection
     </div>
 
-    <br>
-
-    ✅ Dryness (Kekeringan)
-
-    <br><br>
-
+    ✅ Dryness (Kekeringan) 
+                
     ✅ Fungal disease (Penyakit jamur)
-
-    <br><br>
-
+                
     ✅ Magnesium Deficiency (Kekurangan magnesium)
-
-    <br><br>
-
+                
     ✅ Scale insect (Hama kutu sisik)
 
     </div>
@@ -600,10 +592,6 @@ Silakan upload gambar daun kelapa sawit.
                     "YOLOv8m-cls"
                 )
 
-                st.metric(
-                    "Accuracy",
-                    "77.78%"
-                )
 
             with info2:
 
